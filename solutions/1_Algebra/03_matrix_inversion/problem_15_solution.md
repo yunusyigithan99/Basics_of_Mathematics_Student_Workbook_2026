@@ -39,7 +39,8 @@ We need to:
 - **Step 1: Compute the determinant of $A$:**
   $$\det A = (2 \cdot 3) - (1 \cdot 1) = 6 - 1 = 5$$
 
-- **Step 2: Find the inverse matrix $A^{-1}$:**
+- **Step 2: Find the inverse matrix $A^{-1}$ using the $2 \times 2$ rule $\begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ ($ad - bc \neq 0$):**
+  With $a = 2, b = 1, c = 1, d = 3$ and $\det A = 5 \neq 0$, swap the main diagonal entries ($2 \leftrightarrow 3$) and negate the off-diagonal entries ($1 \to -1$) to form the adjugate matrix $\begin{pmatrix} 3 & -1 \\ -1 & 2 \end{pmatrix}$, then multiply by $\frac{1}{\det A} = \frac{1}{5}$:
   $$A^{-1} = \frac{1}{5} \begin{pmatrix} 3 & -1 \\ -1 & 2 \end{pmatrix}$$
 
 - **Step 3: Multiply $A^{-1}$ by $b = \begin{pmatrix} 7 \\ 8 \end{pmatrix}$:**
@@ -84,11 +85,9 @@ $$x = \begin{pmatrix} \frac{13}{5} \\ \frac{9}{5} \end{pmatrix}$$
    Both methods yield the exact same solution: $x_1 = \frac{13}{5}$ and $x_2 = \frac{9}{5}$.
 2. **Comparison of Steps and Computational Effort:**
    - **Method 1 ($A^{-1}b$):**
-     Required: (1) computing the determinant, (2) computing all 4 entries of $A^{-1}$, and (3) performing matrix-vector multiplication with dot products.
-     Total scalar operations: $\approx 10$ multiplications and $5$ additions.
+     Required three stages: (1) computing the determinant, (2) computing all 4 entries of $A^{-1}$, and (3) performing matrix-vector multiplication with dot products.
    - **Method 2 (Gaussian Elimination):**
-     Required: (1) one row swap, (2) one row elimination ($R_2 - 2R_1$), and (3) one back-substitution.
-     Total scalar operations: $\approx 4$ multiplications and $3$ additions.
+     Required three direct stages: (1) one row swap, (2) one row elimination ($R_2 - 2R_1$), and (3) one back-substitution.
 3. **Which method is simpler in this example:**
    **Gaussian elimination is simpler.**
    It works directly toward the solution of the vector $x$ without taking the detour of computing the full matrix inverse $A^{-1}$. Finding $A^{-1}$ computes extra unneeded information (an entire matrix) just to solve for two numbers.

@@ -20,11 +20,12 @@ We need to:
 1. **Linear Equations as Lines in $\mathbb{R}^2$:**
    Every linear equation $ax + by = c$ (with $(a, b) \neq (0, 0)$) defines a straight line in the 2D plane.
 2. **Intersection of Two Lines:**
-   - If two lines have **different slopes** ($m_1 \neq m_2$), they are not parallel.
+   - Assuming both lines are non-vertical so that their slopes $m_1, m_2$ are defined, if they have **different slopes** ($m_1 \neq m_2$), they are not parallel.
    - In Euclidean plane geometry, any two distinct non-parallel straight lines must intersect at **exactly one unique point**.
    - The coordinates of this intersection point $(x_0, y_0)$ represent the unique solution to the system.
 3. **Determinant Non-Zero Condition:**
-   $$\det A = a_{11}a_{22} - a_{12}a_{21} \neq 0 \iff m_1 \neq m_2 \iff \text{Unique intersection}$$
+   $$\det A = a_{11}a_{22} - a_{12}a_{21} \neq 0 \iff \text{Unique intersection}$$
+   (When both slopes are defined, $\det A \neq 0$ is equivalent to $m_1 \neq m_2$; unlike the slope test, the determinant criterion remains valid even if one of the lines is vertical.)
 
 ---
 
@@ -82,7 +83,7 @@ Convert each equation into slope-intercept form ($y = mx + b$):
 ---
 
 ## 5. Why Each Step Is Valid
-- **Linear Combination Invariance:** Multiplying Equation 1 by $2$ and subtracting it from Equation 2 is an affine projection that preserves the common point $(6, 4)$.
+- **Reversibility of Elimination:** Replacing Equation 2 by its difference with twice Equation 1 ($R_2 \leftarrow R_2 - 2R_1$) is a reversible elementary row operation (reversed by $R_2 \leftarrow R_2 + 2R_1$); reversibility preserves the entire solution set of the system.
 - **Uniqueness of Euclidean Intersections:** If two points $P \neq Q$ belonged to both lines, the line through $P$ and $Q$ would be unique, forcing the two lines to be identical, contradicting $m_1 \neq m_2$.
 
 ---

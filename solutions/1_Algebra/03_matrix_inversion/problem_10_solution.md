@@ -80,7 +80,7 @@ The verification is complete.
 
 ## 5. Why Each Step Is Valid
 - **Diagonal Ring Homomorphism:** The ring of $n \times n$ diagonal matrices is isomorphic to the direct product of $n$ copies of the field $\mathbb{R}$ ($\mathbb{R} \times \dots \times \mathbb{R}$). An element in a product ring is invertible if and only if each coordinate component is invertible in $\mathbb{R}$.
-- **Zero-Row Non-Invertibility:** Any matrix with a complete row of zeros cannot be transformed into the identity matrix by row operations because no linear combination of other rows can create a pivot in a zero row.
+- **Rank Obstruction to Invertibility:** Although an elementary row operation such as $R_2 \leftarrow R_2 + R_1$ can replace the zero row of $E$ with $(2, 0, 0)$, elementary row operations always preserve the rank of a matrix. Because $\operatorname{rank}(E) = 2$ while $\operatorname{rank}(I_3) = 3$, no sequence of elementary row operations can transform $E$ into $I_3$.
 
 ---
 

@@ -87,7 +87,7 @@ All three points match the polynomial curve exactly.
 
 ## 5. Why Each Step Is Valid
 - **Point-Curve Incidence Definition:** A point belongs to the graph of a function if and only if its coordinates satisfy the defining formula.
-- **Vandermonde Determinant Invertibility:** For distinct nodes $x_0=0, x_1=1, x_2=2$, the determinant is $\prod_{i>j} (x_i - x_j) = (1-0)(2-0)(2-1) = 2 \neq 0$, ensuring unique solvability.
+- **Vandermonde Determinant Invertibility:** For the displayed column order $(x^2, x, 1)$ at distinct nodes $x_0 = 0, x_1 = 1, x_2 = 2$, swapping the first and third columns relative to the standard ascending order $(1, x, x^2)$ introduces a minus sign, giving $\det = -\prod_{i > j} (x_i - x_j) = -(1-0)(2-0)(2-1) = -2 \neq 0$ (whereas ordering the columns as $(1, x, x^2)$ with unknown vector $(c, b, a)^T$ gives $+2 \neq 0$). In either convention, the determinant is non-zero, guaranteeing unique solvability.
 
 ---
 

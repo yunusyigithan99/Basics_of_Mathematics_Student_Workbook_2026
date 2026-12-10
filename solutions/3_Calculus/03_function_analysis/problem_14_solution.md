@@ -132,4 +132,4 @@ This confirms both extrema classifications independently.
 ---
 
 ## 9. Classroom Presentation (3-Sentence Summary)
-From the derivative $f'(x) = (x - 1)(x + 2)$, we immediately see that $f$ is an increasing cubic curve with a local maximum at $x = -2$ and a local minimum at $x = 1$. Differentiating $g(x) = x^3/3 + x^2/2 - 2x$ gives $x^2 + x - 2$, verifying that $g(x)$ is the specific member of this function family passing through the origin. Evaluating $g(x)$ at the critical points gives a maximum peak of $10/3$ at $x = -2$ and a minimum valley of $-7/6$ at $x = 1$, which perfectly matches our qualitative sketch.
+From the derivative $f'(x) = (x - 1)(x + 2)$, we immediately see that $f$ is increasing on $(-\infty, -2)$ and $(1, \infty)$ and decreases on $(-2, 1)$, giving a local maximum at $x = -2$ and a local minimum at $x = 1$. Differentiating $g(x) = x^3/3 + x^2/2 - 2x$ gives $x^2 + x - 2$, verifying that $g(x)$ is the specific member of this function family passing through the origin. Evaluating $g(x)$ at the critical points gives a maximum peak of $10/3$ at $x = -2$ and a minimum valley of $-7/6$ at $x = 1$, which perfectly matches our qualitative sketch.

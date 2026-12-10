@@ -43,6 +43,21 @@ We need to:
   - Intercepts: $(3, 0), (-3, 0), (0, 3), (0, -3)$
 - **Sketching Guide:** Draw a perfectly round, symmetric circle centered at $(0, 0)$ passing through $\pm 3$ on both coordinate axes.
 
+```text
+               y
+               ^
+               |   (0, 3)
+           .---*---.
+         .'         '.
+        /             \
+(-3,0) *       + (0,0) * (3,0)
+-------+-------+-------+------> x
+        \             /
+         '.         .'
+           '---*---'
+               |   (0, -3)
+```
+
 ### Step 2: Analyze Curve 2 ($\frac{x^2}{16} + \frac{y^2}{9} = 1$)
 - **Classification:** **Ellipse** centered at the origin $(0, 0)$ with horizontal major axis.
 - **Why we recognize it:** Both $x^2$ and $y^2$ appear with positive signs and sum to 1, but their denominators are unequal ($16 \neq 9$), indicating unequal stretching along the axes.
@@ -55,6 +70,19 @@ We need to:
   - Foci: $F_1 = (-\sqrt{7}, 0), F_2 = (\sqrt{7}, 0)$
 - **Sketching Guide:** Draw an oval centered at $(0, 0)$ stretched wider horizontally (width 8 from $-4$ to $4$) than vertically (height 6 from $-3$ to $3$).
 
+```text
+                   y
+                   ^
+                   |  (0, 3)
+             .-----*-----.
+          .-'             '-.
+(-4, 0)  *         + (0,0)   * (4, 0)
+---------+---------+---------+---------> x
+          '-.             .-'
+             '-----*-----'
+                   |  (0, -3)
+```
+
 ### Step 3: Analyze Curve 3 ($y^2 = 8x$)
 - **Classification:** **Parabola** with vertex at the origin opening horizontally to the right.
 - **Why we recognize it:** Exactly one variable is squared ($y^2$) while the other appears linearly ($x^1$). Since $x = \frac{y^2}{8} \ge 0$, real solutions only exist for $x \ge 0$.
@@ -66,6 +94,20 @@ We need to:
   - Directrix: $x = -\frac{p}{2} = -2$
   - Sample points: For $x = 2 \implies y^2 = 16 \implies y = \pm 4$; for $x = 8 \implies y = \pm 8$.
 - **Sketching Guide:** Draw an open, U-shaped curve starting at vertex $(0, 0)$, symmetric about the positive $x$-axis, passing through $(2, 4)$ and $(2, -4)$.
+
+```text
+          y
+          ^
+          |           * (2, 4)
+          |        .-'
+          |     .-'
+   V(0,0) |  .-'    F(2,0)
+----------*--------+------------> x  (axis of symmetry: y = 0)
+          |  '-.
+          |     '-.
+          |        '-.
+          |           * (2, -4)
+```
 
 ### Step 4: Analyze Curve 4 ($\frac{x^2}{9} - \frac{y^2}{4} = 1$)
 - **Classification:** **Hyperbola** centered at the origin opening horizontally along the $x$-axis.
@@ -80,13 +122,30 @@ We need to:
   - Foci: $c = \sqrt{a^2 + b^2} = \sqrt{9 + 4} = \sqrt{13} \approx 3.61$, so $F_{1,2} = (\pm \sqrt{13}, 0)$
 - **Sketching Guide:** Draw the asymptotic guide lines $y = \frac{2}{3}x$ and $y = -\frac{2}{3}x$. Then draw two symmetric branches opening left and right, with vertices at $(-3, 0)$ and $(3, 0)$, approaching the asymptotes as $|x| \to \infty$.
 
+```text
+   y = -2x/3         y         y = 2x/3
+       \             ^             /
+    \   \            |            /   /
+     \   '.          |          .'   /
+      \    \         |         /    /
+       \    | (-3,0) |  (3,0) |    /
+--------+---*--------+--------*---+---------> x
+       /    |      (0,0)      |    \
+      /    /         |         \    \
+     /   .'          |          '.   \
+    /   /            |            \   \
+       /             |             \
+```
+
 ---
 
 ## 5. Why Each Step Is Valid
 1. **The equality of quadratic coefficients in $x^2 + y^2 = R^2$** represents isotropic Euclidean distance $\sqrt{x^2 + y^2} = R$.
 2. **Dividing by $a^2$ and $b^2$ in the ellipse equation** performs an independent coordinate scaling along each orthogonal axis.
 3. **The linear degree of $x$ in $y^2 = 8x$** prevents closure, forcing the curve to extend infinitely in one direction.
-4. **The subtraction in $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$** factors into $(\frac{x}{a} - \frac{y}{b})(\frac{x}{a} + \frac{y}{b}) \approx 0$ for large values, mathematically proving the existence of straight-line asymptotes.
+4. **Asymptotic behavior of $\frac{x^2}{9} - \frac{y^2}{4} = 1$:** On the hyperbola, the factored product satisfies $\left(\frac{x}{3} - \frac{y}{2}\right)\left(\frac{x}{3} + \frac{y}{2}\right) = 1$ everywhere (not zero). Solving explicitly for $y$ gives $y = \pm \frac{2}{3}\sqrt{x^2 - 9}$ for $|x| \ge 3$. On each branch, the vertical distance to the corresponding asymptote $y = \pm \frac{2}{3}x$ is
+   $$\frac{2}{3}\left(|x| - \sqrt{x^2 - 9}\right) = \frac{2}{3} \cdot \frac{9}{|x| + \sqrt{x^2 - 9}} = \frac{6}{|x| + \sqrt{x^2 - 9}} \xrightarrow{|x| \to \infty} 0,$$
+   proving that every branch approaches its straight-line asymptote arbitrarily closely as $|x| \to \infty$.
 
 ---
 

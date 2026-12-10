@@ -86,9 +86,11 @@ Notice that $\det A = 0$ for **every single real number $a$**.
 Because a unique solution requires $\det A \neq 0$, and here the determinant is identically zero regardless of $a$, the matrix is permanently singular. The rank of $A$ is at most $1$, which is strictly less than the number of variables ($n = 2$).
 
 **Geometric Proof:**
-- The left-hand side of Equation 1 is $x + y$.
-- The left-hand side of Equation 2 is $a(x + y)$.
-Both equations describe lines with normal vector $(1, 1)$, meaning their slope is always $m = -1$. Because the two lines are always parallel, they either completely coincide (when $a = 2$, giving infinitely many solutions) or are parallel and distinct (when $a \neq 2$, giving no solutions). They can never cross at a single point.
+- Equation 1 is the line $x + y = 2$ (with normal vector $(1, 1)$ and slope $-1$).
+- For $a \neq 0$, dividing Equation 2 ($ax + ay = 4$) by $a$ gives $x + y = \frac{4}{a}$, which also has normal vector $(1, 1)$ and slope $-1$. Hence, for $a \neq 0$, the two lines are always parallel: they coincide completely when $\frac{4}{a} = 2$ ($a = 2$, infinitely many solutions), and are distinct parallel lines when $a \notin \{0, 2\}$ (no solution).
+- For $a = 0$, Equation 2 degenerates to $0x + 0y = 4$, i.e., $0 = 4$, whose solution set is the **empty set $\emptyset$** (not a parallel line).
+
+In all cases, the two equations can never cross at a single point.
 
 ---
 
@@ -102,7 +104,7 @@ Both equations describe lines with normal vector $(1, 1)$, meaning their slope i
 Of the three theoretical possibilities:
 - **Infinitely many solutions** occurs when $a = 2$.
 - **No solution** occurs for all $a \neq 2$.
-- **Exactly one solution** can **never occur** for any value of $a$, because the determinant of the coefficient matrix is identically zero ($\det A = a - a = 0$) for all $a$, meaning the two lines are always parallel and can never cross at a single point.
+- **Exactly one solution** can **never occur** for any value of $a$, because the determinant of the coefficient matrix is identically zero ($\det A = a - a = 0$) for all $a$: when $a \neq 0$ the equations represent parallel (or coinciding) lines, and when $a = 0$ the second equation becomes $0 = 4$ (the empty set), so they can never intersect at a single point.
 
 ---
 
@@ -121,5 +123,5 @@ Of the three theoretical possibilities:
 ---
 
 ## 9. Classroom Presentation (3-Sentence Summary)
-"Eliminating $x$ from the second row gives $0 = 4 - 2a$, which produces infinitely many solutions when $a = 2$ and no solution for all other values $a \neq 2$. The case of exactly one solution can never occur because the coefficient determinant is $a - a = 0$ for every value of $a$. Geometrically, the two equations have identical left-hand side ratios, so the lines are always parallel and can never intersect at a unique point."
+"Eliminating $x$ from the second row gives $0 = 4 - 2a$, which produces infinitely many solutions when $a = 2$ and no solution for all other values $a \neq 2$. The case of exactly one solution can never occur because the coefficient determinant is $a - a = 0$ for every value of $a$. Geometrically, when $a \neq 0$ the two equations describe parallel or coinciding lines $x+y=2$ and $x+y=4/a$, while at $a = 0$ the second equation becomes the impossible condition $0 = 4$, so there can never be a unique intersection point."
 

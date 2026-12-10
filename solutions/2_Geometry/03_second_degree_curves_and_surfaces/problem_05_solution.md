@@ -79,11 +79,27 @@ Now analyze what happens when $|x|$ becomes very large ($|x| \to \infty$):
    $$\lim_{|x| \to \infty} \Big(|y_{\text{asymptote}}| - |y_{\text{curve}}|\Big) = \lim_{|x| \to \infty} \frac{12}{2|x|} = 0.$$
    The vertical separation approaches 0, meaning the hyperbola draws arbitrarily close to the straight lines $y = \pm \frac{3}{4}x$ without ever crossing them.
 
-### Step 5: Description for Sketching
+### Step 5: Sketch and Description
 1. Draw the **central guide box** centered at $(0, 0)$ with horizontal width $2a = 8$ (from $-4$ to $4$) and vertical height $2b = 6$ (from $-3$ to $3$).
 2. Draw the diagonals of this rectangle through $(0, 0)$; these lines extended to infinity are the asymptotes $y = \pm \frac{3}{4}x$.
 3. Plot the vertices at $(-4, 0)$ and $(4, 0)$ on the $x$-axis.
 4. Draw two smooth branches: the right branch opens rightwards starting at vertex $(4, 0)$ and approaches the asymptotes; the left branch opens leftwards starting at $(-4, 0)$ and approaches the asymptotes symmetrically.
+
+```text
+  y = -3x/4              y              y = 3x/4
+       \                 ^                 /
+    \   \  (-4,3) .------|------. (4,3)   /   /
+     \   '.       :      |      :       .'   /
+      \    \      :      |      :      /    /
+       \    |     :      |      :     |    /
+        V1(-4,0)  :    (0,0)    :  V2(4,0)
+--------+---*-----+------+------+-----*---+---------> x
+       /    |     :      |      :     |    \
+      /    /      :      |      :      \    \
+     /   .'       :      |      :       '.   \
+    /   / (-4,-3) '------|------' (4,-3)  \   \
+       /                 |                 \
+```
 
 ---
 

@@ -26,9 +26,9 @@ We are asked to:
    where $\theta \in [0, \pi]$ is the interior angle between the vectors.
 2. **Qualitative Classification by Sign:**
    Since lengths $\|u\| > 0$ and $\|v\| > 0$ are always strictly positive:
-   - If $u \cdot v > 0 \iff \cos \theta > 0 \iff 0 \le \theta < \frac{\pi}{2}$ ($0^\circ \le \theta < 90^\circ$), the angle is **acute**.
-   - If $u \cdot v = 0 \iff \cos \theta = 0 \iff \theta = \frac{\pi}{2}$ ($\theta = 90^\circ$), the angle is **right** (orthogonal).
-   - If $u \cdot v < 0 \iff \cos \theta < 0 \iff \frac{\pi}{2} < \theta \le \pi$ ($90^\circ < \theta \le 180^\circ$), the angle is **obtuse**.
+   - If $u \cdot v > 0 \iff \cos \theta > 0 \iff 0 \le \theta < \frac{\pi}{2}$ ($0^\circ \le \theta < 90^\circ$): the angle is **strictly acute** ($0 < \theta < \frac{\pi}{2}$) when $u$ and $v$ are not parallel, or **zero** ($\theta = 0$) when $u$ and $v$ point in the same direction ($v = \lambda u$ with $\lambda > 0$).
+   - If $u \cdot v = 0 \iff \cos \theta = 0 \iff \theta = \frac{\pi}{2}$ ($\theta = 90^\circ$): the angle is **right** (orthogonal).
+   - If $u \cdot v < 0 \iff \cos \theta < 0 \iff \frac{\pi}{2} < \theta \le \pi$ ($90^\circ < \theta \le 180^\circ$): the angle is **strictly obtuse** ($\frac{\pi}{2} < \theta < \pi$) when $u$ and $v$ are not parallel, or a **straight angle** ($\theta = \pi$) when $u$ and $v$ point in opposite directions ($v = \lambda u$ with $\lambda < 0$).
 3. **Special Cosine Values:**
    Recall from standard trigonometry that $\cos\left(\frac{\pi}{3}\right) = \cos(60^\circ) = \frac{1}{2}$.
 
@@ -40,8 +40,8 @@ We are asked to:
 Evaluate the dot product of $u = (1, 1, 0)$ and $v = (1, 0, 1)$:
 $$u \cdot v = (1)(1) + (1)(0) + (0)(1) = 1 + 0 + 0 = 1.$$
 Since $u \cdot v = 1 > 0$, the cosine of the angle between them must be strictly positive:
-$$\cos \theta > 0.$$
-Therefore, we predict that the angle between $u$ and $v$ is **acute** (strictly between $0^\circ$ and $90^\circ$).
+$$\cos \theta > 0 \implies 0 \le \theta < \frac{\pi}{2}.$$
+Because $u = (1, 1, 0)$ and $v = (1, 0, 1)$ are not parallel (neither is a scalar multiple of the other, so $\theta \neq 0$), we predict that the angle between $u$ and $v$ is strictly **acute** ($0^\circ < \theta < 90^\circ$).
 
 ### Step 2: Compute the Lengths of $u$ and $v$
 Calculate the Euclidean norm for each vector:
@@ -89,5 +89,5 @@ Because the dot product $u \cdot v = 1$ is positive, the angle is predicted to b
 ---
 
 ## 9. Classroom Presentation (3-Sentence Summary)
-First, we find the dot product $u \cdot v = 1$, which is positive, immediately indicating that the angle between the two vectors must be acute. Next, dividing this dot product by the product of their lengths, $\sqrt{2} \cdot \sqrt{2} = 2$, yields $\cos \theta = 1/2$. Inverting the cosine gives an exact angle of $\pi/3$ radians or $60^\circ$, which perfectly validates our initial qualitative prediction.
+First, we find the dot product $u \cdot v = 1 > 0$, and since $u$ and $v$ are not parallel ($\theta \neq 0$), this immediately predicts that the angle between the two vectors is strictly acute ($0 < \theta < \pi/2$). Next, dividing this dot product by the product of their lengths, $\sqrt{2} \cdot \sqrt{2} = 2$, yields $\cos \theta = 1/2$. Inverting the cosine gives an exact angle of $\pi/3$ radians or $60^\circ$, which perfectly validates our initial qualitative prediction.
 

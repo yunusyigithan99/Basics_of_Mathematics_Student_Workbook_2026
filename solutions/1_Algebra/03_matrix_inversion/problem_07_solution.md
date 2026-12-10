@@ -25,6 +25,10 @@ We need to:
    Algebraically, multiplying $(AB)$ by $(B^{-1}A^{-1})$ allows the adjacent inner terms to cancel:
    $$(AB)(B^{-1}A^{-1}) = A(B B^{-1})A^{-1} = A I A^{-1} = A A^{-1} = I$$
    If you incorrectly multiply by $A^{-1}B^{-1}$, you get $(AB)(A^{-1}B^{-1})$, which cannot simplify because $B$ and $A^{-1}$ do not commute!
+3. **Explicit $2 \times 2$ Matrix Inverse Formula:**
+   For any $2 \times 2$ matrix with $ad - bc \neq 0$:
+   $$\begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$$
+   That is, swap the main diagonal entries ($a \leftrightarrow d$), negate the off-diagonal entries ($b \to -b$, $c \to -c$), and divide by the determinant $ad - bc$.
 
 ---
 
@@ -37,14 +41,15 @@ We need to:
 - **Second, compute the determinant of $AB$:**
   $$\det(AB) = (2 \cdot 3) - (3 \cdot 0) = 6 - 0 = 6$$
 
-- **Third, invert $AB$ using the $2 \times 2$ formula:**
+- **Third, invert $AB$ using the $2 \times 2$ formula $\begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$:**
+  Here $a = 2, b = 3, c = 0, d = 3$ (with $ad - bc = 6 \neq 0$). Swapping the diagonal entries ($2 \leftrightarrow 3$) and negating the off-diagonal entries ($3 \to -3$, $0 \to 0$) produces the numerator matrix $\begin{pmatrix} 3 & -3 \\ 0 & 2 \end{pmatrix}$:
   $$(AB)^{-1} = \frac{1}{6} \begin{pmatrix} 3 & -3 \\ 0 & 2 \end{pmatrix} = \begin{pmatrix} \frac{3}{6} & -\frac{3}{6} \\ 0 & \frac{2}{6} \end{pmatrix} = \begin{pmatrix} \frac{1}{2} & -\frac{1}{2} \\ 0 & \frac{1}{3} \end{pmatrix}$$
 
 ---
 
 ### Step 2: Compute $B^{-1}A^{-1}$
 - **Invert $A$:**
-  $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix} \implies \det A = 1$.
+  For $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$, we have $a = 1, b = 1, c = 0, d = 1$, so $\det A = (1)(1) - (1)(0) = 1 \neq 0$. Applying the $2 \times 2$ rule (swapping the diagonal $1$'s and negating off-diagonal $1 \to -1, 0 \to 0$) yields the numerator $\begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix}$:
   $$A^{-1} = \frac{1}{1}\begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix}$$
 
 - **Invert $B$:**

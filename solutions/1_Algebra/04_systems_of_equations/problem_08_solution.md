@@ -104,7 +104,7 @@ The solution to System 1 is $(x, y) = (2, 1)$, and the solution to System 2 is $
 ## 8. Common Mistakes to Avoid
 - **Repeating Left-Hand Side Arithmetic:** Treating each system as an entirely unrelated problem and recalculating the coefficient entries from scratch.
 - **Arithmetic Sign Error in System 2:** Calculating $1 - 2(4) = 1 - 8 = -7$, but mistakenly dropping the negative sign.
-- **Back-Substitution Error:** Writing $x = 4 - 7/3$ instead of $x = 4 + (-7/3)$.
+- **Back-Substitution Sign Error:** Writing $x - (-7/3) = 4 \implies x = 4 + 7/3$ instead of $x + 7/3 = 4 \implies x = 4 - 7/3 = 5/3$.
 
 ---
 

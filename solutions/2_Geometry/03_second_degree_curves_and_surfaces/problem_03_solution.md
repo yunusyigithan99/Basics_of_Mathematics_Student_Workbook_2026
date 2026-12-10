@@ -65,12 +65,27 @@ $$F_1 = (-4, 0) \quad \text{and} \quad F_2 = (4, 0).$$
   2. Because the denominator under $x^2$ ($25$) is larger than the denominator under $y^2$ ($9$), the coordinate $x$ can grow to $\pm 5$ before its contribution reaches $1$, whereas $y$ can only grow to $\pm 3$.
   3. Dividing by a larger number ($25$) "compresses" the effect of larger $x$-values, allowing the curve to span a greater physical width ($10$ units wide) compared to its vertical height ($6$ units tall).
 
-### Step 5: Description for Sketching
+### Step 5: Sketch and Description
 - Center the drawing at the origin $(0, 0)$.
 - Mark the major vertices at $(-5, 0)$ and $(5, 0)$ on the $x$-axis.
 - Mark the minor co-vertices at $(0, -3)$ and $(0, 3)$ on the $y$-axis.
 - Mark the foci at $(-4, 0)$ and $(4, 0)$.
 - Connect the four vertices with a smooth, continuous convex oval that has horizontal tangents at $(0, \pm 3)$ and vertical tangents at $(\pm 5, 0)$.
+
+```text
+                       y
+                       ^
+                       |  B2(0, 3)
+               .-------*-------.
+           .-'                   '-.
+         .'                         '.
+V1(-5,0) *   F1(-4,0)  + (0,0) F2(4,0) * V2(5,0)
+---------+---o---------+---------o---+---------> x
+         '.                         .'
+           '-.                   .-'
+               '-------*-------'
+                       |  B1(0, -3)
+```
 
 ---
 

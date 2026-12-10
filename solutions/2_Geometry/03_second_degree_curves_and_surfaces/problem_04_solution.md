@@ -67,12 +67,28 @@ $$P_1 = (3, 6) \quad \text{and} \quad P_2 = (3, -6).$$
 - **Focus:** $F = (3, 0)$
 - **Directrix:** $x = -3$
 
-### Step 5: Instructions for Making a Sketch
+### Step 5: Sketch and Instructions
 1. Draw Cartesian axes with equal scaling.
 2. Mark the vertex at the origin $V(0, 0)$.
 3. Plot the focus at $F(3, 0)$ and draw the vertical dashed directrix line at $x = -3$.
 4. Plot the two symmetric points $P_1(3, 6)$ and $P_2(3, -6)$ directly above and below the focus.
 5. Draw a smooth, opening curve starting at $(0, 0)$ with a vertical tangent at the origin, passing smoothly through $(3, 6)$ in the first quadrant and $(3, -6)$ in the fourth quadrant, widening continuously as $x$ increases.
+
+```text
+    x = -3          y
+  (directrix)       ^
+       :            |             * P1(3, 6)
+       :            |          .-'
+       :            |       .-'
+       :            |     .'
+       :     V(0,0) |   .'        F(3,0)
+-------+------------*--'----------+------------> x  (axis of symmetry: y = 0)
+       :            |   '.
+       :            |     '.
+       :            |       '-.
+       :            |          '-.
+       :            |             * P2(3, -6)
+```
 
 ---
 

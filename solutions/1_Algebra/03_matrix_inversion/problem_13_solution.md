@@ -44,16 +44,19 @@ We need to:
 - **Compute the determinant of $T$:**
   $$\det T = (2 \cdot 1) - (1 \cdot 0) = 2 - 0 = 2$$
 
-- **Invert $T$ using the $2 \times 2$ formula:**
+- **Invert $T$ using the $2 \times 2$ formula $\begin{pmatrix} a & b \\ c & d \end{pmatrix}^{-1} = \frac{1}{ad - bc} \begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$ ($ad - bc \neq 0$):**
+  For $T = \begin{pmatrix} 2 & 1 \\ 0 & 1 \end{pmatrix}$, we have $a = 2, b = 1, c = 0, d = 1$. Swapping the diagonal entries ($2 \leftrightarrow 1$), negating the off-diagonal entries ($1 \to -1, 0 \to 0$), and dividing by $\det T = 2$ gives:
   $$T^{-1} = \frac{1}{2} \begin{pmatrix} 1 & -1 \\ 0 & 2 \end{pmatrix} = \begin{pmatrix} \frac{1}{2} & -\frac{1}{2} \\ 0 & 1 \end{pmatrix}$$
 
 ---
 
 ### Method 2: Compute $T^{-1}$ via $S^{-1}H^{-1}$
 - **Invert $S = \begin{pmatrix} 2 & 0 \\ 0 & 1 \end{pmatrix}$:**
+  $S$ is a diagonal scaling matrix ($x \mapsto 2x$, $y \mapsto y$), so its inverse $S^{-1}$ takes the reciprocal of each diagonal entry ($2 \to \frac{1}{2}$, $1 \to 1$):
   $$S^{-1} = \begin{pmatrix} \frac{1}{2} & 0 \\ 0 & 1 \end{pmatrix}$$
 
 - **Invert $H = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$:**
+  $H$ performs the horizontal shear $(x, y) \mapsto (x + y, y)$, shifting $x$ by $+y$. Its inverse $H^{-1}$ reverses this shift via $(x, y) \mapsto (x - y, y)$:
   $$H^{-1} = \begin{pmatrix} 1 & -1 \\ 0 & 1 \end{pmatrix}$$
 
 - **Multiply in reverse order ($S^{-1}H^{-1}$):**
@@ -88,7 +91,7 @@ This demonstrates that the inverse transformation must be the composition $(S^{-
 
 ## 5. Why Each Step Is Valid
 - **Cancellation of Inner Terms:** $(HS)(S^{-1}H^{-1}) = H(S S^{-1})H^{-1} = H I H^{-1} = H H^{-1} = I$.
-- **Non-Commutative Shear-Scaling Interaction:** In $T$, scaling affects the horizontal shear factor ($2 \times 1$). In $H^{-1}S^{-1}$, the inverse shear acts before the scale is reduced, producing an erroneous unscaled shear entry of $-1$.
+- **Non-Commutative Shear-Scaling Interaction:** In $T = HS = \begin{pmatrix} 2 & 1 \\ 0 & 1 \end{pmatrix}$, vectors are first scaled horizontally by $2$ and then shifted by $+y$: $(x, y) \mapsto (2x + y, y)$. In the incorrect product $H^{-1}S^{-1}$, **$S^{-1}$ acts first** (halving the $x$-coordinate, which simultaneously halves the $y$-shift inside $2x+y$ to $\frac{1}{2}y$) and **$H^{-1}$ acts second** (subtracting a full $y$), leaving an uncancelled net shift of $-\frac{1}{2}y$ and producing the erroneous $(1, 2)$ entry $-1$ instead of $-\frac{1}{2}$.
 
 ---
 

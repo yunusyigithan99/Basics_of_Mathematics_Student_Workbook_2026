@@ -23,11 +23,16 @@ We need to:
 ## 3. Key Concepts and Theorems
 1. **General Second-Degree Equation in the Plane:**
    $$A x^2 + B xy + C y^2 + D x + E y + F = 0.$$
-   When $B = 0$ (no mixed term), the conic is classified by the signs and degrees of the quadratic terms:
-   - $A \cdot C > 0$ with matching sign on constant: **Ellipse** (or circle if $A = C$).
-   - $A \cdot C < 0$: **Hyperbola**.
-   - Exactly one quadratic term ($A = 0$ or $C = 0$) with linear counterpart: **Parabola**.
-   - $A \cdot C > 0$ with opposing sign on constant ($x^2 + y^2 = -R^2$): **Empty locus (no real points)**.
+   When $B = 0$ (no mixed $xy$ term), **linear terms ($Dx, Ey$) can shift the center and alter the effective constant**—so the original constant $F$ and the signs of $A, C$ alone do not determine whether the locus is real, degenerate, or empty. One must first **complete the squares** (when $A, C \neq 0$) to rewrite the equation in shifted form $A(x - h)^2 + C(y - k)^2 = K$ and then inspect both the signs of $A, C$ and the resulting constant $K$:
+   - $A \cdot C > 0$:
+     - If $K$ has the **same sign** as $A$ and $C$: **Ellipse** (or **circle** if $A = C$).
+     - If $K = 0$: **Single point** $(h, k)$ (degenerate ellipse).
+     - If $K$ has the **opposite sign** to $A$ and $C$: **Empty locus** (no real points).
+     *(For example, $x^2 + y^2 - 4x + 1 = 0$ has positive original constant $F = 1$, yet completing the square yields $(x - 2)^2 + y^2 = 3$, which is a real circle.)*
+   - $A \cdot C < 0$:
+     - If $K \neq 0$: **Hyperbola**.
+     - If $K = 0$ (e.g., $x^2 - y^2 = 0$): **Pair of intersecting lines** (degenerate hyperbola).
+   - Exactly one quadratic term ($A = 0$ or $C = 0$) with a nonzero linear term in the other variable: **Parabola** (if that linear counterpart is absent, the equation degenerates into parallel lines, one line, or the empty set).
 2. **Axiom of Squares for Real Numbers:**
    For any real number $t \in \mathbb{R}$, its square is non-negative:
    $$t^2 \ge 0.$$
@@ -108,7 +113,7 @@ Consequently, no real points satisfy the equation, and the solution set in $\mat
   - Case 1: $A = 4, B = 0, C = 9 \implies \Delta = 0 - 4(4)(9) = -144 < 0$ (Elliptic type).
   - Case 2: $A = 1, B = 0, C = -1 \implies \Delta = 0 - 4(1)(-1) = +4 > 0$ (Hyperbolic type).
   - Case 3: $A = 1, B = 0, C = 0 \implies \Delta = 0 - 4(1)(0) = 0$ (Parabolic type).
-  - Case 4: $A = 1, B = 0, C = 1 \implies \Delta = -4 < 0$, but constant $F = 1$ has same sign as $A$ and $C$, confirming the locus of real points is empty.
+  - Case 4: $A = 1, B = 0, C = 1 \implies \Delta = -4 < 0$; since there are no linear terms ($D = E = 0$) and the constant $F = 1$ has the same sign as $A$ and $C$, the locus of real points is empty.
 
 ---
 
